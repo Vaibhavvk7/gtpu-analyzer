@@ -1,0 +1,15 @@
+# build artifacts
+build/
+*.o
+*.out
+*.log
+
+# macOS
+.DS_Store
+
+# cmake
+CMakeCache.txt
+CMakeFiles/
+
+# binaries
+gtpu_analyzer
